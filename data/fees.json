@@ -1,0 +1,87 @@
+{
+  "shoolini": {
+    "Computer Science Engineering": {
+      "range": "₹1,50,000 - ₹2,00,000",
+      "perYear": "per year"
+    },
+    "Mechanical Engineering": {
+      "range": "₹1,40,000 - ₹1,90,000",
+      "perYear": "per year"
+    },
+    "Civil Engineering": {
+      "range": "₹1,30,000 - ₹1,80,000",
+      "perYear": "per year"
+    },
+    "Electrical Engineering": {
+      "range": "₹1,40,000 - ₹1,90,000",
+      "perYear": "per year"
+    },
+    "MBA": {
+      "range": "₹2,50,000 - ₹3,50,000",
+      "perYear": "per year"
+    },
+    "BBA": {
+      "range": "₹1,20,000 - ₹1,60,000",
+      "perYear": "per year"
+    },
+    "B.Pharm": {
+      "range": "₹1,60,000 - ₹2,10,000",
+      "perYear": "per year"
+    },
+    "M.Pharm": {
+      "range": "₹2,00,000 - ₹2,50,000",
+      "perYear": "per year"
+    },
+    "Biotechnology": {
+      "range": "₹1,50,000 - ₹2,00,000",
+      "perYear": "per year"
+    },
+    "Chemistry": {
+      "range": "₹80,000 - ₹1,20,000",
+      "perYear": "per year"
+    }
+  },
+  "srm": {
+    "Computer Science Engineering": {
+      "range": "₹2,50,000 - ₹3,50,000",
+      "perYear": "per year"
+    },
+    "Electronics & Communication Engineering": {
+      "range": "₹2,40,000 - ₹3,40,000",
+      "perYear": "per year"
+    },
+    "Aerospace Engineering": {
+      "range": "₹2,60,000 - ₹3,60,000",
+      "perYear": "per year"
+    },
+    "Biotechnology Engineering": {
+      "range": "₹2,30,000 - ₹3,20,000",
+      "perYear": "per year"
+    },
+    "MBA": {
+      "range": "₹3,50,000 - ₹5,00,000",
+      "perYear": "per year"
+    },
+    "BBA": {
+      "range": "₹1,80,000 - ₹2,50,000",
+      "perYear": "per year"
+    },
+    "MBBS": {
+      "range": "₹15,00,000 - ₹25,00,000",
+      "perYear": "per year"
+    },
+    "BDS": {
+      "range": "₹8,00,000 - ₹12,00,000",
+      "perYear": "per year"
+    },
+    "BA LLB": {
+      "range": "₹2,00,000 - ₹3,00,000",
+      "perYear": "per year"
+    },
+    "BBA LLB": {
+      "range": "₹2,20,000 - ₹3,20,000",
+      "perYear": "per year"
+    }
+  }
+}
+

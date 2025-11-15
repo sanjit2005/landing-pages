@@ -1,0 +1,21 @@
+{
+  "shoolini": {
+    "name": "Shoolini University",
+    "location": "Solan, Himachal Pradesh",
+    "established": "2009",
+    "type": "Private University",
+    "overview": "Shoolini University is a leading private university in India, known for its innovative teaching methods, world-class infrastructure, and strong industry connections. The university offers a wide range of undergraduate, postgraduate, and doctoral programs across various disciplines.",
+    "tagline": "Rising by the Power of Knowledge",
+    "accreditation": "NAAC Accredited, UGC Recognized"
+  },
+  "srm": {
+    "name": "SRM University",
+    "location": "Chennai, Tamil Nadu",
+    "established": "1985",
+    "type": "Private University",
+    "overview": "SRM University is one of India's premier private universities, renowned for its excellence in education, research, and innovation. With state-of-the-art facilities and a global perspective, SRM prepares students for successful careers in their chosen fields.",
+    "tagline": "World Class Education",
+    "accreditation": "NAAC Accredited, UGC Recognized"
+  }
+}
+

@@ -1,0 +1,123 @@
+{
+  "shoolini": {
+    "engineering": [
+      {
+        "name": "Computer Science Engineering",
+        "duration": "4 years",
+        "description": "Comprehensive program covering software development, AI, and emerging technologies"
+      },
+      {
+        "name": "Mechanical Engineering",
+        "duration": "4 years",
+        "description": "Focus on design, manufacturing, and automation systems"
+      },
+      {
+        "name": "Civil Engineering",
+        "duration": "4 years",
+        "description": "Infrastructure development and sustainable construction practices"
+      },
+      {
+        "name": "Electrical Engineering",
+        "duration": "4 years",
+        "description": "Power systems, electronics, and renewable energy technologies"
+      }
+    ],
+    "management": [
+      {
+        "name": "MBA",
+        "duration": "2 years",
+        "description": "Advanced business management with specialization options"
+      },
+      {
+        "name": "BBA",
+        "duration": "3 years",
+        "description": "Foundation in business administration and management"
+      }
+    ],
+    "pharmacy": [
+      {
+        "name": "B.Pharm",
+        "duration": "4 years",
+        "description": "Pharmaceutical sciences and drug development"
+      },
+      {
+        "name": "M.Pharm",
+        "duration": "2 years",
+        "description": "Advanced pharmaceutical research and development"
+      }
+    ],
+    "sciences": [
+      {
+        "name": "Biotechnology",
+        "duration": "4 years",
+        "description": "Cutting-edge research in life sciences and biotechnology"
+      },
+      {
+        "name": "Chemistry",
+        "duration": "3 years",
+        "description": "Fundamental and applied chemistry principles"
+      }
+    ]
+  },
+  "srm": {
+    "engineering": [
+      {
+        "name": "Computer Science Engineering",
+        "duration": "4 years",
+        "description": "Advanced curriculum in software engineering, AI, and cloud computing"
+      },
+      {
+        "name": "Electronics & Communication Engineering",
+        "duration": "4 years",
+        "description": "Modern electronics, communication systems, and embedded technologies"
+      },
+      {
+        "name": "Aerospace Engineering",
+        "duration": "4 years",
+        "description": "Aircraft design, propulsion systems, and space technology"
+      },
+      {
+        "name": "Biotechnology Engineering",
+        "duration": "4 years",
+        "description": "Biotech applications in healthcare and industry"
+      }
+    ],
+    "management": [
+      {
+        "name": "MBA",
+        "duration": "2 years",
+        "description": "Global business leadership and strategic management"
+      },
+      {
+        "name": "BBA",
+        "duration": "3 years",
+        "description": "Comprehensive business administration foundation"
+      }
+    ],
+    "medicine": [
+      {
+        "name": "MBBS",
+        "duration": "5.5 years",
+        "description": "Medical degree with clinical training"
+      },
+      {
+        "name": "BDS",
+        "duration": "5 years",
+        "description": "Dental surgery and oral healthcare"
+      }
+    ],
+    "law": [
+      {
+        "name": "BA LLB",
+        "duration": "5 years",
+        "description": "Integrated law program with arts foundation"
+      },
+      {
+        "name": "BBA LLB",
+        "duration": "5 years",
+        "description": "Integrated law program with business foundation"
+      }
+    ]
+  }
+}
+
